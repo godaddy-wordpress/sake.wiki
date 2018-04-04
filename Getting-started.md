@@ -29,7 +29,7 @@ Alternatively you can use [Homebrew](http://brew.sh/) on OS X to install:
 
 `$ brew update && brew install node`
 
-## 3. Installing sake
+## 2. Installing sake
 
 Sake needs to be installed for each plugin repo you're working with, although only once for multi-plugin repos.
 We'll use Node's package manager (NPM) to install Sake. Type the following in your command-line tool of choice.
