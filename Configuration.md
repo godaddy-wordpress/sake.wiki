@@ -207,5 +207,6 @@ module.exports = {
   // a link to the Github release will be added as a comment to the card. This only works for WC-based deploys
   // for now.
   trelloBoard: '2918734sd'
+  autoload: false // whether the plugin uses autoloading. If true, 'vendor/composer/' and 'vendor/autoload.php' will be retained during deploy
 }
 ```
