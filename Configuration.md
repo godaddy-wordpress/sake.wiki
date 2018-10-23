@@ -24,6 +24,7 @@ This will output the full configuration JSON (truncated here to save space):
      fonts: 'assets/fonts',
      build: 'build',
      tmp: '/tmp/sake',
+     exclude: [],
      assetPaths:
       { css: 'src/assets/css',
         js: 'src/assets/js',
@@ -146,7 +147,9 @@ module.exports = {
     build: 'build',
     // path to the directory where production (WC and WP.org SVN) repos are cloned, may be an absolute path or
     // relative to current working directory
-    tmp: '/tmp/sake'
+    tmp: '/tmp/sake',
+    // array of paths that should be excluded from the build
+    exclude: []
   },
 
   // Task-specific settings, set the key to task name and provide any settings as needed. Since sake uses Gulp
