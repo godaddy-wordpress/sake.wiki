@@ -7,8 +7,6 @@ Add these entries to your `.bash_profile` (or `.zprofile` if you use zsh):
 ```sh
 export GITHUB_USERNAME="yourusername"
 export GITHUB_API_KEY="xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
-export TERLLO_API_KEY="xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
-export TRELLO_API_TOKEN="xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
 export DROPBOX_PATH="~/Dropbox (SkyVerge)/"
 ```
 
