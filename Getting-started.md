@@ -2,12 +2,22 @@
 
 ## 0. Setting up your environment
 
-Add these entries to your `.bash_profile` (or `.zprofile` if you use zsh):
+Add the following entries to your `.bash_profile` (or `.zprofile` if you use zsh):
 
 ```sh
 export GITHUB_USERNAME="yourusername"
 export GITHUB_API_KEY="xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
 export DROPBOX_PATH="~/Dropbox (SkyVerge)/"
+```
+
+Alternatively, you can create a `.env` file in the plugin repo root directory. This works for both single- and multi-plugin repos. The entries in the `.env` file will override any variables set in your bash profile. This is mostly useful when developing and testing sake itself.
+
+Note: Please make sure to **not** commit any `.env` files to the plugin repo.
+
+```
+GITHUB_USERNAME="alternativeusername"
+GITHUB_API_KEY="xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+DROPBOX_PATH="~/Dropbox (SkyVerge)/"
 ```
 
 ## 1. Installing Node.js
