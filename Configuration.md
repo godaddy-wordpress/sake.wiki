@@ -109,7 +109,6 @@ module.exports = {
   paths: {
     src: '.'
   },
-  trelloBoard: 'Q8tnCyea',
   framework: 'v4',
   multiPluginRepo: true
 }
@@ -206,10 +205,6 @@ module.exports = {
   // the e-commerce platform this plugin is for, 'wc' or 'edd' - currently this only affects whether the
   // "WC tested up to" version will be automatically bumped on deploy or not
   platform: 'wc',
-  // The trello board - when provided, the plugin card will be automatically moved to "Deploy Update" list and
-  // a link to the Github release will be added as a comment to the card. This only works for WC-based deploys
-  // for now.
-  trelloBoard: '2918734sd'
   autoload: false // whether the plugin uses autoloading. If true, 'vendor/composer/' and 'vendor/autoload.php' will be retained during deploy
 }
 ```
