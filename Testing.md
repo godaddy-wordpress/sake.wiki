@@ -25,7 +25,7 @@ Sake can create the `trunk` and `assets` directory, but it expects the `tags` di
 
 ### Fork a plugin that is distributed in the WordPress.org plugin repository
 
-Create a fork of the repository for a plugin that is distributed in the WordPress.org plugin repository. For example WooCommerce Customizer](https://github.com/wvega/woocommerce-customizer)
+Create a fork of the repository for a plugin that is distributed in the WordPress.org plugin repository. For example [WooCommerce Customizer](https://github.com/wvega/woocommerce-customizer).
 
 Clone your copy of the repo and update Sakè configuration to use a the local SVN repository as the production target for deploy:
 
