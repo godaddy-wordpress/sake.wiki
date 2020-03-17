@@ -1,10 +1,26 @@
+## Test deploys to WooCommerce.com plugins
+
+### Fork a WooCommerce.com plugin
+
+Create a fork of the repository for a plugin that is distributed on WooCommerce.com. For example [WooCommerce Memberships](https://github.com/skyverge/woocommerce-memberships)
+
+Then [[use a development version of Sakè|Using a development version of Saké]] or update the `package.json` file to use a specific branch. In the example below, replace the text after `#` with the name of the branch.
+
+```json
+  devDepedencies: {
+    "sake": "github:skyverge/sake#ch32131/skip-deploy-to-production-repo-tasks"
+  }
+```
+
+`npx sake deploy` will now create commits and releases on your fork of the plugin repository.
+
 ## Test deploys to WordPress.org plugin repository
 
 ### Create a local SVN repository
 
 If you don't have the `svnadmin` command available, install Subversion using homebrew:
 
-    svn install subversion
+    brew install subversion
 
 Now, create an empty SVN repository:
 
@@ -40,7 +56,15 @@ module.exports = {
 }
 ```
 
-Make sure that deploy is set to an object with `type` property set to `wp` and the `production` property set to the path to the local SVN repository.
+Make sure that the `deploy` property is set to an object with `type` property set to `wp` and the `production` property set to the path to the local SVN repository.
+
+Then [[use a development version of Sakè|Using a development version of Saké]] or update the `package.json` file to use a specific branch. In the example below, replace the text after `#` with the name of the branch.
+
+```json
+  devDepedencies: {
+    "sake": "github:skyverge/sake#ch32131/skip-deploy-to-production-repo-tasks"
+  }
+```
 
 ### Deploy
 
