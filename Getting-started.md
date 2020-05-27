@@ -2,6 +2,8 @@
 
 ## 0. Setting up your environment
 
+### TL;DR:
+
 Add the following entries to your `.bash_profile` (or `.zprofile` if you use zsh):
 
 ```sh
@@ -10,15 +12,31 @@ export GITHUB_API_KEY="xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
 export DROPBOX_PATH="~/Dropbox (SkyVerge)/"
 ```
 
-Alternatively, you can create a `.env` file in the plugin repo root directory. This works for both single- and multi-plugin repos. The entries in the `.env` file will override any variables set in your bash profile. This is mostly useful when developing and testing sake itself.
+### Setup Steps
 
-Note: Please make sure to **not** commit any `.env` files to the plugin repo.
+1. [Generate an SSH key](https://help.github.com/en/github/authenticating-to-github/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent) and [add the SSH key to your GitHub account](https://help.github.com/en/github/authenticating-to-github/adding-a-new-ssh-key-to-your-github-account), unless you've already done this in the past.
 
-```
-GITHUB_USERNAME="alternativeusername"
-GITHUB_API_KEY="xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
-DROPBOX_PATH="~/Dropbox (SkyVerge)/"
-```
+2. [Create a personal access token](https://help.github.com/en/github/authenticating-to-github/creating-a-personal-access-token-for-the-command-line) with "repo" access. You will use this token as the `GITHUB_API_KEY` in your environment variables. 
+
+3. Create the `.bash_profile` file: [Guide 1](https://redfinsolutions.com/blog/creating-bashprofile-your-mac), [Guide 2](https://apple.stackexchange.com/a/99836)
+
+4. Add the following entries to your `.bash_profile` (or `.zprofile` if you use zsh):
+
+   ```sh
+   export GITHUB_USERNAME="yourusername"
+   export GITHUB_API_KEY="personal_access_token_from_step_2_above"
+   export DROPBOX_PATH="~/Dropbox (SkyVerge)/"
+   ```
+
+   Alternatively, you can create a `.env` file in the plugin repo root directory. This works for both single- and multi-plugin repos. The entries in the `.env` file will override any variables set in your bash profile. This is mostly useful when developing and testing sake itself.
+
+   Note: Please make sure to **not** commit any `.env` files to the plugin repo.
+
+   ```
+   GITHUB_USERNAME="alternativeusername"
+   GITHUB_API_KEY="xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+   DROPBOX_PATH="~/Dropbox (SkyVerge)/"
+   ```
 
 ## 1. Installing Node.js
 
