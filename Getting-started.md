@@ -4,7 +4,7 @@
 
 ### TL;DR:
 
-Add the following entries to your `.bash_profile` (or `.zprofile` if you use zsh):
+Ensure you have an SSH key set up in your GitHub account and add the following entries to your `.bash_profile` (or `.zprofile` if you use zsh):
 
 ```sh
 export GITHUB_USERNAME="yourusername"
