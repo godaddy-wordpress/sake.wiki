@@ -87,8 +87,11 @@ We'll use Node's package manager (NPM) to install Sake. Type the following in yo
 
 ```sh
 cd path/to/project/
-npm i skyverge/sake    # this should only be run on repo that is not using sake yet
-npm update             # run this when you've cloned an existing plugin repo that already is using sake
+
+# Editor's note: it appears that the following line is only needed when first _initializing_ Sake for a repo and not every time it is being installed so this line has been commented out and left here for posterity. Once confirmed, we should consider moving this to a separate, optional step. 
+# npm i skyverge/sake    # this should only be run on repo that is not using sake yet
+
+npm update               # run this when you've cloned an existing plugin repo that already is using sake
 ```
 
 This will install the `sake` command locally, allowing it to be run from the repo directory with `npx`, ie `npx sake config` 
