@@ -53,6 +53,12 @@ export DROPBOX_PATH="~/Documents/SkyVerge/"
    DROPBOX_PATH="~/path/to/pre-releases/folder/"
    ```
 
+5. Finally, source the bash profile with:
+
+  ```sh
+  source ~/.bash_profile
+  ```
+
 ## 1. Installing Node.js
 
 ### Check if Node.js is already installed
