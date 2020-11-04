@@ -64,12 +64,15 @@ node -v
 
 If `vx.xx.xx` is returned, you're good to go. If you see an error like `command not found`, Node.js is not installed on your system. Note that Sake requires node 8.9.4+
 
-### Download and Install
-[Download](http://nodejs.org/download/) an installer for your platform and follow the on-screen instructions to install.
+### Use brew to install Node
 
-Alternatively you can use [Homebrew](http://brew.sh/) on OS X to install:
+You can use [Homebrew](http://brew.sh/) on OS X to install:
 
-`$ brew update && brew install node`
+```sh
+brew update && brew install node
+```
+
+Alternatively, if you can't use Homebrew, you can [download](http://nodejs.org/download/) an installer for your platform and follow the on-screen instructions to install.
 
 ## 2. Installing sake
 
@@ -78,8 +81,8 @@ We'll use Node's package manager (NPM) to install Sake. Type the following in yo
 
 ```sh
 cd path/to/project/
-npm i skyverge/sake # this should only be run on repo that is not using sake yet
-npm update # run this when you've cloned an existing plugin repo that already is using sake
+npm i skyverge/sake    # this should only be run on repo that is not using sake yet
+npm update             # run this when you've cloned an existing plugin repo that already is using sake
 ```
 
 This will install the `sake` command locally, allowing it to be run from the repo directory with `npx`, ie `npx sake config` 
