@@ -95,3 +95,5 @@ npm update               # run this when you've cloned an existing plugin repo t
 ```
 
 This will install the `sake` command locally, allowing it to be run from the repo directory with `npx`, ie `npx sake config` 
+
+Note that you will be asked for your SSH key passphrase if this is the first time you are using it. Mac should store this in the keychain for future connections. 
