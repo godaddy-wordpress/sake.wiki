@@ -1,6 +1,6 @@
 # Just config' it
 
-Sake is built with convention over configuration in mind, so most plugins need little to no configuration at all. That said, we do have many different plugins, including some legacy ones which means the default setup may not be suitable for everything. For this reason, each multi-plugin repo and each individual plugin can provide it's own configuration file, `sake.config.js` to customize almost any aspect of Sake.
+Sake is built with convention over configuration in mind, so most plugins need little to no configuration at all. That said, the default setup may not be suitable for everything. For this reason, each multi-plugin repo and each individual plugin can provide it's own configuration file, `sake.config.js` to customize almost any aspect of Sake.
 
 Note that [CLI options](https://github.com/skyverge/sake/wiki/CLI-options) are separate from configuration.
 
