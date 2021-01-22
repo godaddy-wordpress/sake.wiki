@@ -2,7 +2,7 @@
 
 ### Fork a WooCommerce.com plugin
 
-Create a fork of the repository for a plugin that is distributed on WooCommerce.com. For example [WooCommerce Memberships](https://github.com/skyverge/woocommerce-memberships)
+Create a fork of the repository for a plugin that is distributed on WooCommerce.com.
 
 Then [[use a development version of Sakè|Using a development version of Saké]] or update the `package.json` file to use a specific branch. In the example below, replace the text after `#` with the name of the branch.
 
