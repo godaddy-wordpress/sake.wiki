@@ -68,4 +68,4 @@ Then [[use a development version of Sakè|Using a development version of Saké]]
 
 ### Deploy
 
-`npx sake deploy` will now create commits and releases on your fork of the plugin repository and commit modifications to the local SVN repository. 
+`npx sake deploy` will now create commits and releases on your fork of the plugin repository and commit modifications to the local SVN repository.
