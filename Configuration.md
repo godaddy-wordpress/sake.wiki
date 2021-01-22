@@ -73,7 +73,7 @@ Will result in something like this:
 
 ## Providing a configuration file
 
-Sake will look for a `sake.config.js` file in the directory it's being run, and if none is found, also one level up - in the parent directory. This is to facilitate multi-plugin repos, such as https://github.com/skyverge/wc-plugins - where the main configuration is provided on repo-level, which individual plugins inherit and can also override when needed. To override the parent config file, simply place a `sake.config.js` file in the plugin subdirectory.
+Sake will look for a `sake.config.js` file in the directory it's being run, and if none is found, also one level up - in the parent directory. This is to facilitate multi-plugin repos, which individual plugins inherit and can also override when needed. To override the parent config file, simply place a `sake.config.js` file in the plugin subdirectory.
 
 ### Example of a single-plugin repo:
 ```
