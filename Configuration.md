@@ -44,7 +44,11 @@ This will output the full configuration JSON (truncated here to save space):
      production:
       { url: 'http://plugins.svn.wordpress.org/jilt-for-woocommerce',
         user: 'SkyVerge',
-        name: 'jilt-for-woocommerce' } },
+        name: 'jilt-for-woocommerce' },
+     docs:
+      { url: 'git@github.com:skyverge/plugin-docs.git'',
+        owner: 'skyverge',
+        name: 'plugin-docs' } },
   platform: 'wc',
   plugin:
    { name: 'Jilt for WooCommerce',
@@ -201,6 +205,16 @@ module.exports = {
     // Note that DEPLOY_PRODUCTION env variable will take precendence.
     // Alias for `deploy.repo`
     production: process.env.DEPLOY_PRODUCTION || 'skyverge/wc-plugins-test'
+    // The docs repo for this plugin. Sake offers to create documentation issues after a version of the plugin
+    // that includes new features or tweaks existing behavior is deployed.
+    //
+    // Sake will always attempt to parse the docs repo unless `deploy.docs` is set to `false` in the config file. It will throw an error if no value is defined or the value is invalid.
+    //
+    // Valid values:
+    // * 'owner/plugin-slug'
+    // * 'git@github.com:owner/plugin-slug.git'
+    // * false // do not ask to create a doc issue
+    docs: process.env.DEPLOY_DOCS || 'skyverge/wc-plugin-docs'
   },
   // the e-commerce platform this plugin is for, 'wc' or 'edd' - currently this only affects whether the
   // "WC tested up to" version will be automatically bumped on deploy or not
