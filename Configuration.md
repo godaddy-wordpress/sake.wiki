@@ -6,7 +6,7 @@ Note that [CLI options](https://github.com/skyverge/sake/wiki/CLI-options) are s
 
 ## Check existing configuration
 
-Before creating or adjusting a config file, it may be a good idea to check what the default configuration for a plugin looks like. Sake provides a convenient task, aptly named `config` just for that. 
+Before creating or adjusting a config file, it may be a good idea to check what the default configuration for a plugin looks like. Sake provides a convenient task, aptly named `config` just for that.
 
 ```
 $ npx sake config
