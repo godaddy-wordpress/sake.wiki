@@ -9,21 +9,31 @@ Ensure you have an SSH key set up in your GitHub account and add the following e
 ```sh
 export GITHUB_USERNAME="yourusername"
 export GITHUB_API_KEY="xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
-export DROPBOX_PATH="~/path/to/pre-releases/folder/"
+export WP_SVN_USER="username"
+export SAKE_PRE_RELEASE_PATH="~/path/to/pre-releases/folder/"
 ```
 
-**Note:** Despite the deceptive name of the `DROPBOX_PATH` variable, this should no longer point to your Dropbox folder. Instead, the path should be to the folder which contains the `skyverge-prereleases` folder. 
+- The `WP_SVN_USER` variable should contain the username used to commit plugin changes to the WordPress.org SVN repository.
+- The `SAKE_PRE_RELEASE_PATH` variable should point to a directory where you want to store the zip for pre-release versions of a plugin created with `npx sake prerelease`. Create the directory if necessary before trying to use sake.
 
-As such, you will need to create this folder and place it somewhere on your computer. As an example, if you have placed the `skyverge-prereleases` folder at the following path:
+**Note:** Previous versions of Sake used the `DROPBOX_PATH` variable instead of `SAKE_PRE_RELEASE_PATH`. Despite the deceptive name of the `DROPBOX_PATH` variable, it didn't point to your Dropbox folder. Instead, the path was set to the folder which contains the pre-releases folder.
 
-```
-~/Documents/SkyVerge/skyverge-prereleases/
-```
-
-the `DROPBOX_PATH` line should be set to:
+As an example, if you had a pre-releases folder named `prereleases` at the following path:
 
 ```
-export DROPBOX_PATH="~/Documents/SkyVerge/"
+~/Documents/Projects/prereleases/
+```
+
+the `DROPBOX_PATH` line should had been set to:
+
+```
+export DROPBOX_PATH="~/Documents/Projects/"
+```
+
+Now, the `SAKE_PRE_RELEASE_PATH` line should be set to:
+
+```
+export SAKE_PRE_RELEASE_PATH="~/Documents/Projects/prereleases/"
 ```
 
 
@@ -39,8 +49,9 @@ export DROPBOX_PATH="~/Documents/SkyVerge/"
 
    ```sh
    export GITHUB_USERNAME="yourusername"
-   export GITHUB_API_KEY="personal_access_token_from_step_2_above"
-   export DROPBOX_PATH="~/path/to/pre-releases/folder/"
+   export GITHUB_API_KEY="xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+   export WP_SVN_USER="username"
+   export SAKE_PRE_RELEASE_PATH="~/path/to/pre-releases/folder/"
    ```
 
    Alternatively, you can create a `.env` file in the plugin repo root directory. This works for both single- and multi-plugin repos. The entries in the `.env` file will override any variables set in your bash profile. This is mostly useful when developing and testing sake itself.
@@ -50,7 +61,8 @@ export DROPBOX_PATH="~/Documents/SkyVerge/"
    ```
    GITHUB_USERNAME="alternativeusername"
    GITHUB_API_KEY="xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
-   DROPBOX_PATH="~/path/to/pre-releases/folder/"
+   WP_SVN_USER="username"
+   SAKE_PRE_RELEASE_PATH="~/path/to/pre-releases/folder/"
    ```
 
 5. Finally, source the bash profile with:
