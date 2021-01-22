@@ -196,7 +196,7 @@ module.exports = {
     // to the svn repo must be provided.
     //
     // Valid values:
-    // * 'plugin-slug' // works for either WC or WP deploys
+    // * 'plugin-slug' // works for either WC (assumes 'woocommerce' is the owner) or WP deploys
     // * 'owner/plugin-slug' // works only for WC deploys
     // * 'git@github.com:owner/plugin-slug.git' // works only for WC deploys
     // * 'http://plugins.svn.wordpress.org/plugin-slug' // works only for SVN deploys
