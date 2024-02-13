@@ -220,5 +220,24 @@ module.exports = {
   // "WC tested up to" version will be automatically bumped on deploy or not
   platform: 'wc',
   autoload: false // whether the plugin uses autoloading. If true, 'vendor/composer/' and 'vendor/autoload.php' will be retained during deploy
+
+  // The following optional `bundle` property will instruct Sake to fetch specific files from `node_modules` and copy them into destination folders within the plugin repo; this is helpful when, for example, we want to bundle an external JS dependency such as a frontend or vendor dependency inside the plugin assets. Note that you should have the corresponding `source` defined in the plugin's `package.json` own `dependencies`.
+  bundle: {
+        scripts: [
+            {
+                source: '@my-vendor/my-package/dist',
+                file: 'example-block.js',
+                destination: 'assets/js/blocks',
+            }
+        ],
+        styles: [
+            {
+                source: '@my-vendor/my-package/dist',
+                file: 'exmaple-block.css',
+                destination: 'assets/css/blocks',
+            }
+        ],
+    },
+
 }
 ```
