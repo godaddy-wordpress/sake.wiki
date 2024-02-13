@@ -242,7 +242,8 @@ module.exports = {
 }
 ```
 
-> **Important**
+> 
+> **Note**
 >
 > When using the `bundle` configuration option you should have defined the corresponding sources listed in the `bundle` property in the plugin's `package.json` file - following the above example:
 >
