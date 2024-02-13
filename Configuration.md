@@ -241,3 +241,14 @@ module.exports = {
 
 }
 ```
+
+> **Important**
+>
+> When using the `bundle` configuration option you should have defined the corresponding sources listed in the `bundle` property in the plugin's `package.json` file - following the above example:
+>
+> ```js
+> "dependencies": {
+>    "@my-vendor/my-package": "1.2.3"
+> }
+>```
+> Please ensure this package is installed before the `npx sake bundle` step runs.
