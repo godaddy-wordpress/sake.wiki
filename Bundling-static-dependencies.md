@@ -51,4 +51,7 @@ module.exports = {
 
 How these assets will be enqueued or utilized in the project will be determined by the project's code, but the task will allow to bundle the external asset into the plugin codebase and make it distributable as part of the plugin static assets. This is desirable when development of the JS assets happens on a separate repository and/or needs to be fetched from an external source like via NPM.
 
-It is important to remember that the `bundle` task is not responsible for bumping the dependency in `package.json` and this is intended as any package update should be manually done via `npm install` or `npm update` when appropriate.  
+>
+> **Note**
+> 
+> It is important to remember that the `bundle` task is not responsible for bumping the dependency in `package.json` and this is intended as any package update should be manually done via `npm install` or `npm update` when appropriate.  
