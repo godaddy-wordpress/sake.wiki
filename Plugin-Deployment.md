@@ -96,9 +96,11 @@ Once the release has gone through the main deploy process, you will be prompted 
 
 `Upload plugin to WooCommerce.com?`
 
-At this point, you should visit the plugin's mirror repo at `github.com/woocommerce/{plugin-slug}` and view the single deploy commit, usually named something like `Update {Plugin Name} to x.x.x`. Check the changes in that commit to confirm that there are no surprises, like files added or deleted that shouldn't have been. Once confirmed, you can confirm the prompt.
-
 The plugin will be uploaded to WooCommerce.com! After that, it'll take around 5 minutes to become publicly available.
+
+#### Creating a docs issue
+
+You will then be asked if a docs issue should be created for your release. You can select "No".
 
 ##### What to do if the commit includes unexpected changes?
 
