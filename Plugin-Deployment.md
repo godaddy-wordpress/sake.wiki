@@ -100,13 +100,9 @@ Once the release has gone through the main deploy process, you will be prompted 
 
 `Upload plugin to WooCommerce.com?`
 
-The plugin will be uploaded to WooCommerce.com! After that, it'll take around 5 minutes to become publicly available.
+At this point, you should see a new commit in the plugin repo (`https://github.com/gdcorp-partners/{plugin-slug}`), which bumps the version number of the plugin. You can check this to confirm it looks okay.
 
-#### Creating a docs issue
-
-You will then be asked if a docs issue should be created for your release. If you select "yes", a new issue will be created in the docs repo for the plugin, which communicates to the support team that the plugin documentation should be updated based on this release.
-
-You can likely select "no" for this unless you are introducing a new feature, or changing the way an existing one works in a way that impacts plugin setup.
+When ready, you may press "Enter" or "y" to complete the upload to WooCommerce. After that, it'll take around 5 minutes to become publicly available.
 
 ##### What to do if the commit includes unexpected changes?
 
@@ -114,20 +110,24 @@ If the commit includes unexpected changes, you should decline the prompt to prev
 
 In that case, the new version doesn't go out, so we can remove the unexpected changes without bumping the patch version. We can delete the releases and tags from the repos and re-deploy:
 
-1. Delete the release and tag from the mirror repo
-1. Delete the release and tag from the wc-plugins repo
-1. Revert the versioning commit on the mirror repo
-1. Revert the versioning commit on the wc-plugins repo
+1. Revert the versioning commit on the plugin's repo.
 
 After that, confirming you don't have any local changes, you can re-run [the sake command](#deploy-via-sake).
 
+#### Creating a docs issue
+
+You will then be asked if a docs issue should be created for your release. If you select "yes", a new issue will be created in the docs repo for the plugin, which communicates to the support team that the plugin documentation should be updated based on this release.
+
+You can likely select "no" for this unless you are introducing a new feature, or changing the way an existing one works in a way that impacts plugin setup.
+
 #### Watch for confirmation
 
-For each plugin you deploy, you'll see a notification in #woocommerce Slack for the successful release. You should make sure and confirm that each deployed plugin gets a successful notification, and re-upload any plugins that fail.
+For each plugin you deploy, you'll see a notification in `#mwc-announcements` Slack for the successful release. You should make sure and confirm that each deployed plugin gets a successful notification, and re-upload any plugins that fail.
 
 #### Common Failures
 
 - During deploy
+    - `Could not get release issue: HttpError: Resource protected by organization SAML enforcement. You must grant your Personal Access token access to an organization within this enterprise.` - You have not configured SSO for your GitHub API key.
     - `Error: WC API: Sorry, you don't have permission to access this resource. (wccom_rest_cannot_manage_product)` - This usually indicates that you don't have the `WC_CONSUMER_KEY` and `WC_CONSUMER_SECRET` values defined in your environment.
 - After deploy
     - `virus!` - This usually means that their zip scanning failed for some reason, and that the plugin needs to be re-uploaded
