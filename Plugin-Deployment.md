@@ -100,7 +100,9 @@ The plugin will be uploaded to WooCommerce.com! After that, it'll take around 5 
 
 #### Creating a docs issue
 
-You will then be asked if a docs issue should be created for your release. You can select "No".
+You will then be asked if a docs issue should be created for your release. If you select "yes", a new issue will be created in the docs repo for the plugin, which communicates to the support team that the plugin documentation should be updated based on this release.
+
+You can likely select "no" for this unless you are introducing a new feature, or changing the way an existing one works in a way that impacts plugin setup.
 
 ##### What to do if the commit includes unexpected changes?
 
