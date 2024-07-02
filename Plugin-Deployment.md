@@ -27,8 +27,8 @@ Typically, all plugin deploys are done via [Sake](https://github.com/skyverge/sa
 
 * Ensure the changelog is completed with a list of changes and additions
 * Ensure that the plugin has a development version in the changelog and main plugin file header / version constant
-* Merge the plugin PR into master and delete the PR branch
-* Ensure you're on `master` and pull changes in `wc-plugins` and ensure your local copy is clean without any uncommitted changes
+* Merge the plugin PR into master/main and delete the PR branch
+* Ensure you're on `master` / `main` and ensure your local copy is clean without any uncommitted changes
 * For automated deploys:
   * [Ensure your environment is configured](#setting-up-your-environment)
   * [Deploy via Sake](#deploy-via-sake)
@@ -64,13 +64,15 @@ Where
 
 #### Deploy via Sake
 
-Run `composer install --no-dev` as a sanity check to confirm your vendor directory is clean. This can help to prevent errors during `npx sake deploy` caused by uncommitted changes in the vendors directories (`exussum12/coverage-checker has uncommitted changes` appears sometimes after using `composer phpcs-diff`).
-
-Open your favorite command line app and try:
+Navigate to the repository directory:
 
 ```sh
-cd /path/to/wc-plugins/<plugin-dir>
+cd /path/to/wp-content/plugins/<plugin-dir>
+```
 
+Next we'll reinstall dependencies as a sanity check to confirm your vendor directory is clean. This can help to prevent errors during `npx sake deploy` caused by uncommitted changes in the vendors directories (`exussum12/coverage-checker has uncommitted changes` appears sometimes after using `composer phpcs-diff`).
+
+```sh
 composer install --no-dev
 ```
 
