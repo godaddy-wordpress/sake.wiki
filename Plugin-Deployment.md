@@ -55,11 +55,11 @@ export DEPLOY_DOCS="skyverge/wc-plugins-sales-docs"
 Where
 
 - `GITHUB_USERNAME` is the username associated with your GitHub account
-- `GITHUB_API_KEY` is your personal access token with 'gist', 'repo', and 'user' scopes. These can be [generated on the Applications settings page](https://github.com/settings/tokens/new?scopes=gist,repo,user&description=GoDaddy+Deployments).
+- `GITHUB_API_KEY` is your personal access token with 'gist', 'repo', and 'user' scopes. These can be [generated on the Applications settings page](https://github.com/settings/tokens/new?scopes=gist,repo,user&description=GoDaddy+Deployments). Be sure to configure SSO for the token for `gdcorp-partners`.
 - `WC_CONSUMER_KEY` & `WC_CONSUMER_SECRET` listed under the "WooCommerce API" entry in 1Password
 - `WP_SVN_USER` is the username used to commit plugin changes to the WordPress.org SVN repository. 
 - `SAKE_PRE_RELEASE_PATH` is the path to the SkyVerge pre-releases folder. e.g. `~/Dropbox (SkyVerge)/skyverge-prereleases` or `${DROPBOX_PATH}/skyverge-prereleases/` if you had previously set `DROPBOX_PATH`
-- `SAKE_PRODUCTION_GITHUB_API_KEY` is a personal access token with `gist`, `repo`, and `user` scopes for the WooCommerce mirror repositories. These can be [generated on the Applications settings page](https://github.com/settings/tokens/new?scopes=gist,repo,user&description=WooCommerce+Mirror+Deployments).
+- `SAKE_PRODUCTION_GITHUB_API_KEY` is a personal access token with `gist`, `repo`, and `user` scopes for the WooCommerce mirror repositories. These can be [generated on the Applications settings page](https://github.com/settings/tokens/new?scopes=gist,repo,user&description=WooCommerce+Mirror+Deployments). Be sure to configure SSO for the token for `gdcorp-partners`.
 - `DEPLOY_DOCS` is the owner and name of the repository where Saké should create documentation issues. The default value above should work for all of our plugins.
 
 #### Deploy via Sake
