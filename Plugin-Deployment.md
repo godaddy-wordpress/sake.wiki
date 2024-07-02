@@ -132,6 +132,11 @@ For each plugin you deploy, you'll see a notification in `#mwc-announcements` Sl
 - After deploy
     - `virus!` - This usually means that their zip scanning failed for some reason, and that the plugin needs to be re-uploaded
 
+If you do get an error and need to try again, be sure to follow these steps:
+
+1. Revert the versioning commit in the plugin's repository. This is the commit that the sake task will have done for you during this process. (If it doesn't exist yet, then that's fine.)
+2. Then you can run the deploy again.
+
 #### Product Pages
 
 Sometimes the product pages take extra time to update due to caching. If a new version is taking a long time to show up, you can check the list of versions in the marketplace admin to confirm all is well. If the new version is there, it'll eventually appear in the product pages.
