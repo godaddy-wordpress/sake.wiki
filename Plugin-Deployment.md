@@ -49,7 +49,7 @@ export WC_CONSUMER_SECRET="cs_xxxxxxxxx"
 export WP_SVN_USER="SkyVerge" 
 export SAKE_PRE_RELEASE_PATH="~/path/to/pre-releases/folder/"
 export SAKE_PRODUCTION_GITHUB_API_KEY="xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
-export DEPLOY_DOCS="skyverge/wc-plugins-sales-docs"
+export DEPLOY_DOCS="gdcorp-partners/wc-plugins-sales-docs"
 ```
 
 Where
@@ -118,7 +118,7 @@ After that, confirming you don't have any local changes, you can re-run [the sak
 
 You will then be asked if a docs issue should be created for your release. If you select "yes", a new issue will be created in the docs repo for the plugin, which communicates to the support team that the plugin documentation should be updated based on this release.
 
-You can likely select "no" for this unless you are introducing a new feature, or changing the way an existing one works in a way that impacts plugin setup.
+You should select "yes" for this if the release introduces new features, or changes the way an existing one works that may impact the documentation.
 
 #### Watch for confirmation
 
