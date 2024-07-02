@@ -74,11 +74,15 @@ cd /path/to/wc-plugins/<plugin-dir>
 composer install --no-dev
 ```
 
+Next, ensure sake is up to date:
+
+```sh
+npm update sake
+```
+
 Then, once you have set everything up as [instructed above](#setting-up-your-environment):
 
 ```sh
-cd /path/to/wc-plugins/<plugin-dir>
-
 npx sake deploy
 ```
 
