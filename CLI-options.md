@@ -8,6 +8,7 @@ Sake has retained most of the CLI options from our Grunt build system, mostly re
 
 * `minify` - whether to minify styles and scripts during compile/build/deploy - defaults to `true`.
 * `skip_pot` - whether to skip compiling the POT file during compile/build/deploy - defaults to `false`.
+* `skip-linting` - whether to skip linting during compile/build/deploy - defaults to `false`.
 
 ## Task-specific options
 
