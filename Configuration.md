@@ -168,6 +168,17 @@ module.exports = {
     },
     browserSync: {
       url: process.env.BROWSERSYNC_URL || 'plugins-skyverge.test'
+    },
+    lint: {
+      // eslint settings
+      eslint: {
+        // path to custom eslint config file, relative to root plugin directory
+        configFile: '.eslintrc',
+        // array of files to exclude from linting
+        excludeFiles: [
+          'assets/js/jquery-timepicker/jquery.timepicker.js'
+        ]
+      }
     }
   },
 
